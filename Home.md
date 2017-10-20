@@ -1,1 +1,1 @@
-Welcome to the Persona5 wiki!
+Добро пожаловать на русскую вики по игре Persona 5!
